@@ -2,5 +2,6 @@
   "accentColor": "",
   "theme": "obsidian",
   "cssTheme": "Dracula Official",
-  "baseFontSize": 16
+  "baseFontSize": 16,
+  "showRibbon": true
 }

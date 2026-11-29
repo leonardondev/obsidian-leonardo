@@ -1,10 +1,10 @@
 
 
-1 <form>   <fieldset>
+1  <fieldset>
 
 2 blur()
 
-3 Linha
+3 Linha (row)
 
 4 Facilidade de posicionamento
 
@@ -12,7 +12,7 @@
 
 6 type="text"
 
-7 grid-template
+7 grid-template-rows w grid template-columns
 
 8 linear-gradient()
 

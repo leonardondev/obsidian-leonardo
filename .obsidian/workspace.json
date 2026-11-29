@@ -4,21 +4,21 @@
     "type": "split",
     "children": [
       {
-        "id": "712f13c4d8dcd500",
+        "id": "2ee48013ccdaad29",
         "type": "tabs",
         "children": [
           {
-            "id": "154e20d8f7bdcff1",
+            "id": "f737eb1dcc3c6e77",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "MBA/05 - Soft Skills/Quiz 3.md",
+                "file": "README.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Quiz 3"
+              "title": "README"
             }
           }
         ]
@@ -41,10 +41,12 @@
               "type": "file-explorer",
               "state": {
                 "sortOrder": "alphabetical",
-                "autoReveal": false
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
               },
               "icon": "lucide-folder-closed",
-              "title": "Files"
+              "title": "Explorador de arquivos"
             }
           },
           {
@@ -70,8 +72,8 @@
             "state": {
               "type": "starred",
               "state": {},
-              "icon": "lucide-file",
-              "title": "Plugin no longer active"
+              "icon": "lucide-ghost",
+              "title": "starred"
             }
           },
           {
@@ -179,49 +181,51 @@
   "left-ribbon": {
     "hiddenItems": {
       "obsidian-excalidraw-plugin:New drawing": false,
-      "switcher:Open quick switcher": false,
-      "graph:Open graph view": false,
-      "canvas:Create new canvas": false,
-      "daily-notes:Open today's daily note": false,
-      "templates:Insert template": false,
-      "command-palette:Open command palette": false
+      "bases:Criar nova base": false,
+      "switcher:Abrir a troca rápida": false,
+      "graph:Abrir visualização em gráfico": false,
+      "canvas:Criar novo canvas": false,
+      "daily-notes:Abrir a nota de hoje": false,
+      "templates:Inserir modelo": false,
+      "command-palette:Abrir paleta de comandos": false
     }
   },
-  "active": "154e20d8f7bdcff1",
+  "active": "f737eb1dcc3c6e77",
   "lastOpenFiles": [
-    "MBA/05 - Soft Skills/Quiz 1.md",
-    "MBA/05 - Soft Skills/Quiz 2.md",
+    "Desafios Práticos Ignite React/React 2022.md",
+    "Sem título.base",
+    "Prompts para IA/Exemplo de PROMPT - Universo TOTVS.md",
+    "Prompts para IA/IA programadora.md",
+    "README.md",
+    "Prompts para IA",
+    "MBA/02 - Node/+ Marketplace API.md",
+    "Desafios Práticos Ignite React",
+    "MBA/03 - React/+ Marketplace.md",
+    "MBA/03 - React/Quiz 4 - pizza shop.md",
+    "MBA/03 - React/Quiz 3 - DT money.md",
+    "MBA/01 - Start/+ Member-club.md",
+    "MBA/01 - Start/Quiz 2.md",
+    "MBA/01 - Start/Quiz 3.md",
+    "MBA/01 - Start/Quiz 4.md",
+    "MBA/04 - React Native/+ Marketplace Client Mobile.md",
+    "MBA/05 - Soft Skills/+ Soft.md",
+    "MBA/04 - React Native",
     "MBA/05 - Soft Skills/Quiz 3.md",
+    "MBA/05 - Soft Skills/Quiz 4.md",
+    "MBA/05 - Soft Skills/Quiz 7.md",
+    "MBA/05 - Soft Skills/Quiz 5.md",
+    "MBA/05 - Soft Skills/Quiz 6.md",
+    "MBA/05 - Soft Skills/Quiz 2.md",
+    "MBA/05 - Soft Skills/Quiz 1.md",
+    "MBA/05 - Soft Skills/Sem título",
     "Portifoleo/Desenhos/visao-geral.md",
     "MBA/05 - Soft Skills",
     "Portifoleo/Desenhos/tarefas.md",
     "Anotações linux/config do VScode organizado.md",
     "Portifoleo/Desenhos",
     "Anotações linux/Rock Linux 9.0.md",
-    "README.md",
     "Portifoleo",
-    "MBA/03 - React/Quiz 5 - Dev Store.md",
-    "MBA/02 - Node/Quiz 5 - Nest.md",
-    "MBA/02 - Node/Quiz 4 - DDD.md",
-    "MBA/02 - Node/Quiz 3 - SOLID.md",
-    "MBA/03 - React/Quiz 4 - pizza shop.md",
-    "MBA/02 - Node/+ Marketplace API.md",
-    "MBA/03 - React/+ Marketplace.md",
-    "MBA/01 - Start/+ Member-club.md",
-    "MBA/02 - Node/Quiz 2 - gym.md",
-    "MBA/02 - Node/Quiz 1 - streaming.md",
-    "MBA/01 - Start/Iniciando o HTML e CSS.md",
-    "MBA/03 - React/Quiz 1 - Feed.md",
-    "MBA/03 - React/Quiz 2 - Timer.md",
-    "MBA/03 - React/Quiz 3 - DT money.md",
     "MBA/02 - Node",
-    "MBA/03 - React",
-    "MBA/01 - Start/Quiz 2.md",
-    "MBA/01 - Start",
-    "MBA/01 - Start/Quiz 6.md",
-    "MBA/01 - Start/Quiz 5.md",
-    "MBA/01 - Start/Quiz 4.md",
-    "MDA/Untitled",
-    "Anotações linux"
+    "MBA/03 - React"
   ]
 }

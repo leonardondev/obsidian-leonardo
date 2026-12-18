@@ -34,9 +34,79 @@
               "icon": "lucide-file",
               "title": "CLAUDE"
             }
+          },
+          {
+            "id": "15904b1ea5cab282",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "file:/home/leonardo/SansixTec/OPIMED/cotacao/docs/deploy-servidor.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "deploy-servidor"
+            }
+          },
+          {
+            "id": "f2f896284f2daa1c",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "file:/home/leonardo/SansixTec/OPIMED/cotacao/docs/processo-cotacao-email.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "processo-cotacao-email"
+            }
+          },
+          {
+            "id": "423a7e2e16372f3f",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "file:/home/leonardo/SansixTec/OPIMED/cotacao/docs/protheus-gestao-cirurgica.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "protheus-gestao-cirurgica"
+            }
+          },
+          {
+            "id": "88c8372ab3286a27",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "file:/home/leonardo/Desktop/Portas linux docker.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Portas linux docker"
+            }
+          },
+          {
+            "id": "919687d70984c4a2",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "file:/home/leonardo/Desktop/Portas linux docker.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Portas linux docker"
+            }
           }
         ],
-        "currentTab": 1
+        "currentTab": 6
       }
     ],
     "direction": "vertical"
@@ -205,7 +275,7 @@
       "obsidian-excalidraw-plugin:New drawing": false
     }
   },
-  "active": "deb634124b0729f1",
+  "active": "919687d70984c4a2",
   "lastOpenFiles": [
     "Instalações LInux/Cockpit.md",
     "file:/home/leonardo/SansixTec/OPIMED/cotacao/cotacao-cirurgica-backend/.claude/agents/devops.md",
